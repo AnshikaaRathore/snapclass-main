@@ -2,22 +2,30 @@ import streamlit as st
 
 
 def footer_home():
-    logo_url = "https://i.ibb.co/4r5X1FY/apnacollege.png"
-    
-    st.markdown(f"""
-        <div style="margin-top:2rem; display:flex; gap:6px; justify-content:center; items-align:center">
-        <p style="font-weight:bold; color:white;"> Every Presence Matters. </p>
+    st.markdown("""
+        <div style="
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        ">
+            <p style="font-weight: bold; color: white;">
+                © 2026 SnapClass
+            </p>
         </div>
-                
-                """, unsafe_allow_html=True)
+    """, unsafe_allow_html=True)
 
 
 def footer_dashboard():
-    logo_url = "https://i.ibb.co/4r5X1FY/apnacollege.png"
-    
-    st.markdown(f"""
-        <div style="margin-top:2rem; display:flex; gap:6px; justify-content:center; items-align:center">
-        <p style="font-weight:bold; color:black;"> Every Presence Matters. </p>
+    st.markdown("""
+        <div style="
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        ">
+            <p style="font-weight: bold; color: black;">
+                © 2026 SnapClass
+            </p>
         </div>
-                
-                """, unsafe_allow_html=True)
+    """, unsafe_allow_html=True)
